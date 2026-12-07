@@ -6,7 +6,7 @@
                     <h1>Welcome to <br> Wonderful Widgets</h1>
                     <p>We stock the most wonderful of all widgets!</p>
                 </div>
-                <img src="https://unsplash.it/640/428">
+                <img :src="heroImage" alt="">
             </div>
         </div>
         <div class="product-grid">
@@ -31,6 +31,7 @@ export default {
     name: "HomeView", 
     data() {
         return {
+            heroImage: `${process.env.BASE_URL}img/widgets/hero.svg`,
             categories: [],
             products: [],
             category: [],
