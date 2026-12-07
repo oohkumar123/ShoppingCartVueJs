@@ -22,3 +22,5 @@ pnpm-debug.log*
 *.sw?
 node_modules
 _NOTES
+# generated test dashboard
+test-report

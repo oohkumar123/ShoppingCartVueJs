@@ -77,7 +77,7 @@ export default {
             products: [],
             category: [],
             shipping: 20,
-            billingAddress: {name:'Kumar Desai', street:'123 Example Street', city:'Springfield', zip:'00000'},
+            billingAddress: {name:'Sample Customer', street:'123 Example Street', city:'Springfield', zip:'00000'},
             shippingAddress: {name:'', street:'', city:'', zip:''},
             paymentDetails: {method:'', cardNum:'', cardExp:'', cardSec:''},
             account: {loginName:'',loginPassword:''}
